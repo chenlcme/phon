@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+        Direct distribution with Hardened Runtime (non-sandboxed).
+        App Sandbox is intentionally omitted so CoreAudio Process Tap
+        (AudioHardwareCreateProcessTap) can process Phon's own WebKit
+        playback audio with user consent (NSAudioCaptureUsageDescription).
+    -->
+</dict>
+</plist>
